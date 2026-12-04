@@ -1,4 +1,4 @@
-# PowerWash Simulator PCVR Mod
+# PowerWash Simulator PCVR Mod credit: Minibattle
 ## A VR Mod for the 2nd game can be found [here](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod)
 
 ## Watch the trailer [here](https://youtu.be/DDx9Xmmjb_s)
